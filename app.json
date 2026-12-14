@@ -1,0 +1,12 @@
+
+{
+  "expo": {
+    "name": "HOLLYLEE REWARDS",
+    "slug": "hollylee-rewards",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.hollylee.rewards"
+    }
+  }
+}
